@@ -3,6 +3,7 @@ Luwak Architecture
 
 Luwak interfaces with the FUSE file system but rather than trying to mimic the FUSE library API, Luwak takes a more natural (IMHO) approach to presenting FUSE in Java.
 
+![Luwak architecture diagram](https://raw.githubusercontent.com/igeekinc/Luwak/master/docs/graphics/FUSEArchitecture.png)
 
 Implementing a FUSE Filesystem
 ==============================
